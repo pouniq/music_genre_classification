@@ -58,4 +58,4 @@
 ## اپ streamlit
 
 
-[لینک اپ](https://musicgenreclassification-gqwd9ierevaswqbgt4gjmv.streamlit.app/)
+[لینک اپ](https://music-genre-classification-unbx.onrender.com/)
