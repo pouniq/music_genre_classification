@@ -31,7 +31,7 @@ The main objectives are:
 
 ## 🎼 Dataset
 
-The project uses the **[GTZAN Music Genre Dataset](http://marsyas.info/downloads/datasets.html)**.
+The project uses the **[GTZAN Music Genre Dataset](https://www.kaggle.com/datasets/carlthome/gtzan-genre-collection)**.
 
 The original dataset contains 1,000 audio tracks distributed across 10 different genres, with 100 tracks per genre.
 
@@ -60,13 +60,18 @@ Using **Librosa** to extract numerical representations from audio signals.
 
 The extracted features include:
 
-- **MFCC (Mel-Frequency Cepstral Coefficients):** Represents the timbral characteristics of audio.
-- **Chroma Features:** Captures pitch class information.
-- **Spectral Contrast:** Measures differences between spectral peaks and valleys.
-- **RMS Energy:** Represents the signal's overall energy.
-- **Zero-Crossing Rate:** Measures how frequently the audio signal changes sign.
+- *MFCC (Mel-Frequency Cepstral Coefficients):* Represents the timbral characteristics of audio.
+- Chroma Features: Captures pitch class information.
+- *Contrast:* Measures differences between spectral peaks and valleys.
+- RMS Energy: Represents the signal's overall energy.
+- Zero-Crossing Rate: Measures how frequently the audio signal changes sign.
+
 
 Feature extraction is performed using fixed-length audio segments, allowing recordings to be represented as structured numerical observations.
+
+
+_each 30 second audio file into 5 seconds segments._
+
 
 ### 3. Feature Selection and Experiments
 
@@ -92,7 +97,7 @@ Several classification algorithms are investigated and compared:
 
 ### 5. Hyperparameter Optimization
 
-Randomized Search and cross-validation are used to explore different hyperparameter configurations.
+Grid Search and cross-validation are used to explore different hyperparameter configurations.
 
 The goal is to improve predictive performance while controlling overfitting and maintaining generalization to unseen recordings.
 
@@ -103,10 +108,10 @@ Models are evaluated using multiple classification metrics:
 - Accuracy
 - Precision
 - Recall
-- Macro F1-score
+- **Macro F1-score**
 - Confusion Matrix
 
-**GroupKFold cross-validation** is used to account for the relationship between audio segments originating from the same recording.
+*GroupKFold cross-validation* is used to account for the relationship between audio segments originating from the same recording.
 
 By grouping observations by their original audio file, segments from the same recording are kept within the same cross-validation fold. This helps reduce data leakage and provides a more realistic evaluation.
 
@@ -137,7 +142,7 @@ Users can upload an audio file and receive predictions from the trained classifi
 
 The application connects the audio preprocessing and feature extraction pipeline to the trained model, making the project usable without manually executing the notebooks.
 
-**[Open the Streamlit Application →](https://musicgenreclassification-gqwd9ierevaswqbgt4gjmv.streamlit.app/)**
+**[Open the Streamlit Application →](https://music-genre-classification-unbx.onrender.com/)**
 
 ---
 
@@ -254,10 +259,10 @@ Potential directions for further development:
 
 - Expand the training dataset with more diverse and modern recordings.
 - Investigate deep learning approaches for audio classification.
-- Explore transfer learning using pretrained audio models.
 - Investigate more advanced audio representations.
 - Improve model interpretability and error analysis.
 - Evaluate generalization on independent music datasets.
+- dig into more sub-genres in music.
 
 ---
 
