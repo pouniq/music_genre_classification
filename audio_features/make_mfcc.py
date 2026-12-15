@@ -18,7 +18,7 @@ ipd.Audio(BASE_PATH+hiphop)
 ipd.Audio(BASE_PATH+rock)
 
 y_disco, sr = librosa.load('Data/genres_original/disco/disco.00007.wav', sr = 22050, duration = 3)
-y_metal, _ = librosa.load('Data/genres_original/metal/metal.00007.wav', sr = 22050)
+y_metal, _ = librosa.load('../Data/genres_original/metal/metal.00007.wav', sr = 22050)
 
 y_disco.shape
 
