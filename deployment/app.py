@@ -133,13 +133,15 @@ if uploaded is not None:
                 st.markdown("#### Model 2, SVM (classifier)")
                 st.badge(top_genre_raw_svm)
                 st.success(f"**{top_genre_raw_svm}** ({top_score_raw_svm:.0%})")
-                st.bar_chart(df_svm)
+                st.bar_chart(df_svm_raw)
+
 
             with col2:
                 st.markdown("#### Model 2, Tuned SVM")
                 st.badge(top_genre_svm)   # was top_genre
                 st.success(f"**{top_genre_svm}** ({top_score_svm:.0%})")
-                st.bar_chart(df_svm_raw)
+                st.bar_chart(df_svm)
+        
 
         except Exception as e:
             st.exception(e)
